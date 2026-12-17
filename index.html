@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111116" />
+    <meta
+      name="description"
+      content="A calm, focused space to think and create with AI Mate."
+    />
+    <title>AI Mate — Your thinking partner</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="AI Mate home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path
+                d="M16 4.5 18.9 13l8.6 3-8.6 2.9-2.9 8.6-2.9-8.6L4.5 16l8.6-3L16 4.5Z"
+                fill="currentColor"
+              />
+              <circle cx="24.8" cy="7.2" r="2.2" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">AI Mate</span>
+        </a>
+        <div class="status" aria-label="AI Mate is online">
+          <span class="status-dot"></span>
+          <span>Online</span>
+        </div>
+      </header>
+
+      <main class="chat-layout">
+        <section class="conversation" aria-label="Conversation with AI Mate">
+          <div class="message-list" id="message-list" aria-live="polite">
+            <article class="message assistant-message welcome-message">
+              <div class="avatar" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none">
+                  <path
+                    d="M16 4.5 18.9 13l8.6 3-8.6 2.9-2.9 8.6-2.9-8.6L4.5 16l8.6-3L16 4.5Z"
+                    fill="currentColor"
+                  />
+                  <circle cx="24.8" cy="7.2" r="2.2" fill="currentColor" />
+                </svg>
+              </div>
+              <div class="message-content">
+                <div class="message-meta">
+                  <span class="sender-name">AI Mate</span>
+                  <span class="message-time">just now</span>
+                </div>
+                <div class="bubble">
+                  <p>Hello! How can I help you today?</p>
+                </div>
+              </div>
+            </article>
+            <div
+              class="suggestions"
+              id="suggestions"
+              aria-label="Suggested prompts"
+            >
+              <button type="button" class="suggestion">
+                Help me brainstorm ideas
+              </button>
+              <button type="button" class="suggestion">
+                Explain something simply
+              </button>
+              <button type="button" class="suggestion">
+                Write a first draft
+              </button>
+            </div>
+          </div>
+          <div class="composer-wrap">
+            <form class="composer" id="chat-form">
+              <label class="sr-only" for="message-input">Message AI Mate</label>
+              <textarea
+                id="message-input"
+                name="message"
+                rows="1"
+                placeholder="Message AI Mate..."
+                autocomplete="off"
+                aria-describedby="composer-hint"
+              ></textarea>
+              <button
+                class="send-button"
+                id="send-button"
+                type="submit"
+                aria-label="Send message"
+                disabled
+              >
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M5 12h14M13 5l7 7-7 7"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+            </form>
+            <p class="composer-hint" id="composer-hint">
+              <span>Enter to send</span><span class="hint-divider">·</span
+              ><span>Shift + Enter for a new line</span>
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
